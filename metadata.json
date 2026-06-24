@@ -1,0 +1,6 @@
+{
+  "name": "Artifact Virtual",
+  "description": "An immersive audio-visual virtual experience across multiple advanced research wings including AI/ML, Blockchain, Finance, Applied Math, and Robotics, featuring responsive visual realms and real-time low-latency Gemini AI commentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
